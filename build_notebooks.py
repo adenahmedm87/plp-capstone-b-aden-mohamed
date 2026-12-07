@@ -15,6 +15,20 @@ def code(text):
 
 
 def save(name, cells):
+    # Make linked source files visible even to reviewers reading notebooks only.
+    if name == '01_cleaning.ipynb':
+        cells.append(md('## Appendix: reusable cleaning module\n\n'
+                        'Canonical file: [src/cleaning.py](../src/cleaning.py). '
+                        'This is a readable copy of the module used above.\n\n'
+                        '```python\n' + (ROOT / 'src/cleaning.py').read_text() + '\n```'))
+        cells.append(md('## Appendix: dependencies\n\n'
+                        'Canonical file: [requirements.txt](../requirements.txt).\n\n'
+                        '```text\n' + (ROOT / 'requirements.txt').read_text() + '\n```'))
+    if name == '03_analysis.ipynb':
+        cells.append(md('## Appendix: all seven SQL queries\n\n'
+                        'Canonical file: [sql/queries.sql](../sql/queries.sql). '
+                        'Every statement is executed through pd.read_sql above.\n\n'
+                        '```sql\n' + (ROOT / 'sql/queries.sql').read_text() + '\n```'))
     nb = nbf.v4.new_notebook(cells=cells)
     nb.metadata.kernelspec = {'display_name': 'Python 3', 'language': 'python', 'name': 'python3'}
     nbf.write(nb, ROOT / 'notebooks' / name)

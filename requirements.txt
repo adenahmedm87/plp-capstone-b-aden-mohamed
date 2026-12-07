@@ -7,4 +7,6 @@ jupyter
 nbformat
 nbclient
 ipykernel
+ipython
 reportlab
+pypdf

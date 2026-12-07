@@ -3,6 +3,29 @@
 **ADEN AHMED MOHAMED — PLP Data Analytics, 1M DEVIS**  
 **Track B: Fintech and Mobile Money**
 
+## Required submission files: direct access
+
+All links below point to files committed on this repository's `main` branch.
+The executive summary is available in both accepted Markdown and PDF formats.
+
+| Required component | File and evidence |
+|---|---|
+| Reusable cleaning module | [src/cleaning.py](src/cleaning.py): `clean_diaries(raw)` returns related clean tables and a cleaning log |
+| SQL queries | [sql/queries.sql](sql/queries.sql): seven commented queries; JOIN in Q3, GROUP BY/HAVING in Q2-Q7, LAG window functions in Q4/Q7 |
+| Dependencies | [requirements.txt](requirements.txt): Python libraries used by the notebooks, runners and report builders |
+| Cleaning and SQLite | [01_cleaning.ipynb](notebooks/01_cleaning.ipynb): audit, log, keys and database; full cleaning source in its appendix |
+| Structured EDA | [02_eda.ipynb](notebooks/02_eda.ipynb): univariate, bivariate, segmentation and cohort charts |
+| SQL, KPIs and statistics | [03_analysis.ipynb](notebooks/03_analysis.ipynb): executed SQL, definitions, paired test and full SQL appendix |
+| Executive summary | [PDF](reports/executive_summary.pdf) and [Markdown](reports/executive_summary.md) |
+| One-page visual report | [reports/visual_report.pdf](reports/visual_report.pdf) and [PNG](reports/visual_report.png) |
+| Stakeholder Excel file | [reports/stakeholder_summary.xlsx](reports/stakeholder_summary.xlsx): Rules, Monthly and Cohorts filterable tables |
+| Full presentation | [reports/slides.pdf](reports/slides.pdf): eight slides, plus [readable slide companion](reports/slides.md) |
+| Reproduction verification | [reports/submission_check.md](reports/submission_check.md) and `python verify_submission.py` |
+
+For a complete local download, use GitHub **Code > Download ZIP**, or clone the
+repository. Raw licensed household records and the private SQLite database are
+intentionally excluded; obtain the source using [data/README.md](data/README.md).
+
 A book-inspired investigation of an everyday analytics assumption: does a pause
 in mobile-money use mean that a customer has left? Using real Kenya Financial
 Diaries, this project compares fixed inactivity cutoffs with a transparent rule
@@ -122,6 +145,8 @@ Download the V2.0 CSV yourself following `data/README.md` and put it at
 ```bash
 python run_notebooks.py
 python build_report.py
+python build_executive_summary.py
+python verify_submission.py
 python -m unittest discover -s tests -v
 ```
 

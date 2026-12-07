@@ -1,0 +1,60 @@
+{
+  "verified_date": "2026-12-07",
+  "files": [
+    {
+      "path": "src/cleaning.py",
+      "bytes": 6556,
+      "sha256": "e08197952c076c7f18086f7bff22983068182ebfd980cd84fb0122475e03484e"
+    },
+    {
+      "path": "sql/queries.sql",
+      "bytes": 3528,
+      "sha256": "7a39b09e7b868ff29a45ee0745c406795e5eb19e148c32339fff243e14fb71e9"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 98,
+      "sha256": "07fd5a27ea0433b3b4dff537b2197355eb7ea46f1d4e9fa135c26325e56111a9"
+    },
+    {
+      "path": "notebooks/01_cleaning.ipynb",
+      "bytes": 28110,
+      "sha256": "5cf81219dec3382512ed1cd3e3f4690c949bda11840963bc80688605e618ec5b"
+    },
+    {
+      "path": "notebooks/02_eda.ipynb",
+      "bytes": 619077,
+      "sha256": "b1c29574043e0940cd067efdf4733bc672441c3f1698228f0716903f41f1fb3f"
+    },
+    {
+      "path": "notebooks/03_analysis.ipynb",
+      "bytes": 171746,
+      "sha256": "e00e67e7d9a5132100a71b47532c839a28f5e2ebfbd23fd69368247d90bcb435"
+    },
+    {
+      "path": "reports/executive_summary.pdf",
+      "bytes": 5631,
+      "sha256": "9fed5753c128fdd2e81684af4e29f313b75f75217edf49b0b3184ae335e1010a"
+    },
+    {
+      "path": "reports/executive_summary.md",
+      "bytes": 4231,
+      "sha256": "6fbd0986e5a9bf4405a476bd41a3213faf5181000861e542806a181125db74d4"
+    },
+    {
+      "path": "reports/visual_report.pdf",
+      "bytes": 40944,
+      "sha256": "7477355da37d57afd5baaec5ec883f2d965af65c69edb0b29f1d71bdfd7cbf84"
+    },
+    {
+      "path": "reports/slides.pdf",
+      "bytes": 584593,
+      "sha256": "15b03c9d74bc3deae8855bd0253030e2f9dc44930f8a3323bc6b21d777df1de0"
+    },
+    {
+      "path": "reports/stakeholder_summary.xlsx",
+      "bytes": 15341,
+      "sha256": "5c5fbfd5e902aae7e3c9494deb22fc94374610d8fd5008f21fda7ecbd686ed13"
+    }
+  ]
+}
