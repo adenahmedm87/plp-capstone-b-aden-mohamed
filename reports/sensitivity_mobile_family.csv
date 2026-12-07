@@ -1,0 +1,5 @@
+rule,eligible_households,flagged_households,returning_flags,returning_share_of_flags,publication_note
+Fixed 14 days,175,92,,,Withheld: small complementary outcome cell
+Fixed 30 days,175,40,40.0,1.0,Published
+Fixed 60 days,175,0,0.0,,Published
+Prior rhythm,175,59,59.0,1.0,Published

@@ -1,0 +1,8 @@
+metric,definition,calculation,value,unit
+Observed households,Distinct households in retained source,COUNT(DISTINCT household_key),298.0,households
+Mobile activity days,Distinct household/date with mobile-related activity; all source dates,COUNT(*) FROM mobile_days,6788.0,household-days
+Eligible holdout households,All observation and prior-use criteria at 31 May 2013,len(holdout),176.0,households
+30-day flag rate,Eligible households with recency >30 / eligible households,flagged_households / eligible_households,0.22727272727272727,fraction
+Return among 30-day flags,Flagged households with mobile activity in next 60 days / flags,returning_flags / flagged_households,1.0,fraction
+Rhythm excess flags,Rhythm flags minus 30-day flags on same eligible households,rhythm_flagged - fixed_flagged,19.0,households
+Error difference,Rhythm classification error minus fixed-30 error; equal error costs,mean(rhythm_wrong - fixed_wrong) * 100,10.795454545454545,percentage points

@@ -1,0 +1,9 @@
+dimension,issue,rows_affected,treatment
+Completeness,Missing KES values,519.0,Do not impute spending; retain valid activity dates
+Uniqueness,Exact duplicate candidates,3060.0,Flag; row surrogate and distinct activity days
+Uniqueness,Repeated source IDs: excess rows,258164.0,Do not assume trx_id is a primary key
+Validity,Unparseable transaction dates,0.0,Explicit %d%b%Y parsing
+Validity,Nonpositive KES values,4489.0,Possible balances/corrections; no sign reversal
+Consistency,Missing transfer-mode labels,7657.0,Unknown label; no invented payment mode
+Accuracy,External verification unavailable,,Diary self-report cannot be verified against provider logs
+Timeliness,Historical 2012–2013 observations,,Research demonstration; not a current market estimate

@@ -1,0 +1,9 @@
+period,rule,eligible_households,flagged_households,returning_flags,returning_share_of_flags,publication_note
+Calibration,Fixed 14 days,174,91,,,Withheld: small complementary outcome cell
+Calibration,Fixed 30 days,174,40,,,Withheld: small complementary outcome cell
+Calibration,Fixed 60 days,174,0,0.0,,Published
+Calibration,Prior rhythm,174,54,,,Withheld: small complementary outcome cell
+Holdout,Fixed 14 days,176,92,,,Withheld: small complementary outcome cell
+Holdout,Fixed 30 days,176,40,40.0,1.0,Published
+Holdout,Fixed 60 days,176,0,0.0,,Published
+Holdout,Prior rhythm,176,59,59.0,1.0,Published

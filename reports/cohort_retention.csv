@@ -1,0 +1,22 @@
+cohort,month_since_first_observed,retention_pct,status,eligible_households,active_households
+2012-09,0,100.0,Observed,22.0,22.0
+2012-09,1,60.19417475728155,Observed,103.0,62.0
+2012-09,2,100.0,Observed,103.0,103.0
+2012-09,3,39.80582524271845,Observed,103.0,41.0
+2012-09,4,,Suppressed or insufficient coverage,,
+2012-09,5,46.601941747572816,Observed,103.0,48.0
+2012-09,6,45.63106796116505,Observed,103.0,47.0
+2012-10,0,100.0,Observed,65.0,65.0
+2012-10,1,,Suppressed or insufficient coverage,,
+2012-10,2,56.33802816901409,Observed,71.0,40.0
+2012-10,3,,Suppressed or insufficient coverage,,
+2012-10,4,70.4225352112676,Observed,71.0,50.0
+2012-10,5,57.74647887323944,Observed,71.0,41.0
+2012-10,6,,Suppressed or insufficient coverage,,
+2012-11,0,100.0,Observed,73.0,73.0
+2012-11,1,44.827586206896555,Observed,87.0,39.0
+2012-11,2,,Suppressed or insufficient coverage,,
+2012-11,3,48.275862068965516,Observed,87.0,42.0
+2012-11,4,49.42528735632184,Observed,87.0,43.0
+2012-11,5,88.50574712643679,Observed,87.0,77.0
+2012-11,6,43.67816091954023,Observed,87.0,38.0

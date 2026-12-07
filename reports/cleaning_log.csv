@@ -1,0 +1,12 @@
+rule,rows_affected,action
+Exact duplicate candidates,3060,Retain and flag; test activity-day sensitivity
+Repeated source transaction IDs,293443,Retain; allocate unique row surrogate
+Parse trx_date,0,Explicit day-month abbreviation-year; invalid dates quarantined
+Parse first_trx_date_hh,0,Explicit day-month abbreviation-year; invalid dates quarantined
+Parse last_trx_date_hh,0,Explicit day-month abbreviation-year; invalid dates quarantined
+Missing or nonnumeric KES value,519,Retain activity evidence; exclude from value measures
+Zero or negative KES value,4489,Retain and flag; exclude from positive gross recorded value
+Invalid household/date or outside observation boundaries,0,Quarantine from analysis; raw source remains unchanged
+Opening/closing balance records,7666,Retain with flag; exclude from activity and flow measures
+Research gifts,1621,Retain with flag; exclude from activity and flow measures
+Source rows retained,483949,Source identifiers removed from clean tables

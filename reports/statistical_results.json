@@ -1,0 +1,9 @@
+{
+  "n": 176,
+  "fixed_only_wrong": 0,
+  "rhythm_only_wrong": 19,
+  "mcnemar_exact_p": 3.814697265625e-06,
+  "error_difference_pp": 10.795454545454545,
+  "bootstrap_low_pp": 6.25,
+  "bootstrap_high_pp": 15.340909090909092
+}

@@ -1,0 +1,10 @@
+data/raw/
+data/processed/
+private_diaries/
+*.db
+*.sqlite
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.zip
+*.log
